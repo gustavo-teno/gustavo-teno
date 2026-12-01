@@ -1,4 +1,4 @@
-## Hi there 👋
+studying ds&ai @ ufpb
 
 <!--
 **gustavo-teno/gustavo-teno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
